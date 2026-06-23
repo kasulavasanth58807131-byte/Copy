@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Vasanth Kasula — AI & Data Science Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-inner">
+    <div class="loader-ring"></div>
+    <div class="loader-text"><span id="loader-pct">0</span><span class="loader-sym">%</span></div>
+  </div>
+</div>
+
+<!-- CURSOR -->
+<div id="cursor"></div>
+<div id="cursor-trail"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-logo">VK<span class="logo-dot">.</span></div>
+  <div class="nav-center">
+    <a href="#about" class="nav-link" data-text="About">About</a>
+    <a href="#projects" class="nav-link" data-text="Work">Work</a>
+    <a href="#skills" class="nav-link" data-text="Skills">Skills</a>
+    <a href="#experience" class="nav-link" data-text="Journey">Journey</a>
+    <a href="#contact" class="nav-link" data-text="Contact">Contact</a>
+  </div>
+  <a href="mailto:kasulavasanth55@gmail.com" class="nav-cta">Hire Me <span class="arrow-icon">↗</span></a>
+</nav>
+
+<!-- ═══════════════════ HERO ═══════════════════ -->
+<section id="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      <span>Available for new roles</span>
+    </div>
+    <h1 class="hero-title">
+      <span class="title-line" data-text="KASULA">KASULA</span>
+      <span class="title-line accent-line" data-text="VASANTH">VASANTH</span>
+    </h1>
+    <p class="hero-sub">
+      <span class="sub-word">AI</span>
+      <span class="sub-sep">/</span>
+      <span class="sub-word">ML</span>
+      <span class="sub-sep">/</span>
+      <span class="sub-word">GenAI</span>
+      <span class="sub-sep">/</span>
+      <span class="sub-word">Data</span>
+    </p>
+    <p class="hero-desc">IBM-certified Data Scientist building production-grade AI systems.<br/>From neural networks to RAG pipelines — I make data intelligent.</p>
+    <div class="hero-ctas">
+      <a href="#projects" class="btn-primary">
+        <span>Explore Work</span>
+        <span class="btn-icon">↓</span>
+      </a>
+      <a href="https://vasanthkasula.github.io/vasanth-portfolio" target="_blank" class="btn-ghost">Portfolio Site ↗</a>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="hstat">
+      <span class="hstat-num" data-count="91">0</span><span class="hstat-sym">%</span>
+      <span class="hstat-lbl">Model Accuracy</span>
+    </div>
+    <div class="hstat-divider"></div>
+    <div class="hstat">
+      <span class="hstat-num" data-count="500">0</span><span class="hstat-sym">+</span>
+      <span class="hstat-lbl">Concurrent Users</span>
+    </div>
+    <div class="hstat-divider"></div>
+    <div class="hstat">
+      <span class="hstat-num" data-count="40">0</span><span class="hstat-sym">%</span>
+      <span class="hstat-lbl">RAG Accuracy Boost</span>
+    </div>
+    <div class="hstat-divider"></div>
+    <div class="hstat">
+      <span class="hstat-num" data-count="10">0</span><span class="hstat-sym">+</span>
+      <span class="hstat-lbl">AI Projects</span>
+    </div>
+  </div>
+
+  <div class="scroll-hint">
+    <div class="scroll-line"></div>
+    <span>SCROLL</span>
+  </div>
+</section>
+
+<!-- ═══════════════════ ABOUT ═══════════════════ -->
+<section id="about">
+  <div class="section-noise"></div>
+  <div class="about-grid">
+    <div class="about-left reveal-left">
+      <div class="section-eyebrow">// 01 — About</div>
+      <h2 class="section-title">Crafting <em>Intelligence</em><br/>from Raw Data</h2>
+      <p class="about-p">I'm a Data Scientist & AI Engineer from Hyderabad with a B.Tech in CSE (JNTU 2024). Currently interning at <strong>Elavence Skills</strong>, I build end-to-end AI systems that don't just work in notebooks — they run in production.</p>
+      <p class="about-p">My stack spans classical ML, deep learning, LLM orchestration, and RAG pipelines. I've built systems serving 500+ concurrent users, achieved R²=0.9995 on regression tasks, and automated research workflows that cut time by 60%.</p>
+      <p class="about-p">When I'm not training models, I'm preparing for <strong>GATE DA</strong>, exploring game development, and following anime.</p>
+      <div class="about-links">
+        <a href="https://github.com/vasanthkasula" target="_blank" class="alink">GitHub ↗</a>
+        <a href="https://kaggle.com/vasanthkasula" target="_blank" class="alink">Kaggle ↗</a>
+        <a href="https://leetcode.com/u/vasanth_kasula" target="_blank" class="alink">LeetCode ↗</a>
+        <a href="https://linkedin.com/in/vasanth-kasula-314428285" target="_blank" class="alink">LinkedIn ↗</a>
+      </div>
+    </div>
+
+    <div class="about-right reveal-right">
+      <!-- Animated "avatar" — abstract AI identity -->
+      <div class="avatar-frame">
+        <canvas id="avatar-canvas"></canvas>
+        <div class="avatar-ring r1"></div>
+        <div class="avatar-ring r2"></div>
+        <div class="avatar-ring r3"></div>
+        <div class="avatar-label">
+          <span class="mono">VASANTH_KASULA.AI</span>
+        </div>
+      </div>
+      <div class="about-cards">
+        <div class="mini-card tilt-card">
+          <span class="mc-icon">🎓</span>
+          <div>
+            <div class="mc-title">B.Tech CSE</div>
+            <div class="mc-sub">JNTU Hyderabad · 2024</div>
+          </div>
+        </div>
+        <div class="mini-card tilt-card">
+          <span class="mc-icon">🏆</span>
+          <div>
+            <div class="mc-title">Rank 1</div>
+            <div class="mc-sub">BIET Hackathon</div>
+          </div>
+        </div>
+        <div class="mini-card tilt-card">
+          <span class="mc-icon">📍</span>
+          <div>
+            <div class="mc-title">Hyderabad</div>
+            <div class="mc-sub">On-site · Remote (India)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ PROJECTS ═══════════════════ -->
+<section id="projects">
+  <div class="section-noise"></div>
+  <div class="section-header reveal-up">
+    <div class="section-eyebrow">// 02 — Selected Work</div>
+    <h2 class="section-title">Things I've <em>Built</em></h2>
+  </div>
+
+  <div class="projects-grid">
+
+    <article class="proj-card tilt-card featured reveal-up" data-color="#b44fff">
+      <div class="proj-glow"></div>
+      <div class="proj-meta">
+        <span class="proj-tag">Gen AI</span>
+        <span class="proj-tag">Live</span>
+      </div>
+      <div class="proj-num mono">01</div>
+      <h3 class="proj-title">AI Manga Generator</h3>
+      <p class="proj-desc">Full-stack Stable Diffusion pipeline generating 1000+ pages/minute at 90% style accuracy. NLP auto-dialogue, layout generation, serving 500+ concurrent users with &lt;10s GPU latency.</p>
+      <div class="proj-metrics">
+        <span class="metric">⚡ 1000+ pages/min</span>
+        <span class="metric">👥 500+ users</span>
+        <span class="metric">🎨 90% accuracy</span>
+      </div>
+      <div class="proj-stack">
+        <span>Stable Diffusion</span><span>NLP</span><span>GPU Optim.</span><span>Python</span>
+      </div>
+      <a href="https://github.com/vasanthkasula" target="_blank" class="proj-link">View Project ↗</a>
+    </article>
+
+    <article class="proj-card tilt-card reveal-up" data-color="#00d4ff" style="--delay:0.1s">
+      <div class="proj-glow"></div>
+      <div class="proj-meta">
+        <span class="proj-tag">ML</span>
+        <span class="proj-tag live-tag">Live</span>
+      </div>
+      <div class="proj-num mono">02</div>
+      <h3 class="proj-title">Multiple Disease Prediction</h3>
+      <p class="proj-desc">ML system predicting diabetes, heart disease & Parkinson's. Random Forest, SVM, Logistic Regression ensemble. Deployed live on Streamlit Cloud.</p>
+      <div class="proj-metrics">
+        <span class="metric">🎯 91% Accuracy</span>
+        <span class="metric">📊 F1: 0.89</span>
+      </div>
+      <div class="proj-stack">
+        <span>Scikit-learn</span><span>Streamlit</span><span>Pandas</span><span>Seaborn</span>
+      </div>
+      <a href="https://mdpproject-vasanth.streamlit.app/" target="_blank" class="proj-link">Live Demo ↗</a>
+    </article>
+
+    <article class="proj-card tilt-card reveal-up" data-color="#ff2d78" style="--delay:0.2s">
+      <div class="proj-glow"></div>
+      <div class="proj-meta">
+        <span class="proj-tag">Gen AI</span>
+        <span class="proj-tag">RAG</span>
+      </div>
+      <div class="proj-num mono">03</div>
+      <h3 class="proj-title">CrewAI Research Assistant</h3>
+      <p class="proj-desc">Multi-agent AI research tool with RAG + vector DBs. 90% task automation, 60% reduction in research time. Integrated OpenAI & Gemini APIs.</p>
+      <div class="proj-metrics">
+        <span class="metric">🤖 90% automation</span>
+        <span class="metric">⬆️ 40% accuracy boost</span>
+      </div>
+      <div class="proj-stack">
+        <span>CrewAI</span><span>LangChain</span><span>FAISS</span><span>OpenAI</span>
+      </div>
+      <a href="https://github.com/vasanthkasula" target="_blank" class="proj-link">View Project ↗</a>
+    </article>
+
+    <article class="proj-card tilt-card reveal-up" data-color="#ffd700" style="--delay:0.3s">
+      <div class="proj-glow"></div>
+      <div class="proj-meta">
+        <span class="proj-tag">ML</span>
+      </div>
+      <div class="proj-num mono">04</div>
+      <h3 class="proj-title">Calories Burned Prediction</h3>
+      <p class="proj-desc">Compared 6 ML models on biometric data. XGBoost achieved near-perfect R²=0.9995. Deployed on Streamlit Cloud with full EDA and feature importance visualizations.</p>
+      <div class="proj-metrics">
+        <span class="metric">📈 R²=0.9995</span>
+        <span class="metric">🔬 6 models compared</span>
+      </div>
+      <div class="proj-stack">
+        <span>XGBoost</span><span>Scikit-learn</span><span>Matplotlib</span>
+      </div>
+      <a href="https://github.com/vasanthkasula" target="_blank" class="proj-link">View Project ↗</a>
+    </article>
+
+    <article class="proj-card tilt-card reveal-up" data-color="#00ff9f" style="--delay:0.1s">
+      <div class="proj-glow"></div>
+      <div class="proj-meta">
+        <span class="proj-tag">Analytics</span>
+      </div>
+      <div class="proj-num mono">05</div>
+      <h3 class="proj-title">Hyperliquid Futures Analysis</h3>
+      <p class="proj-desc">Deep statistical analysis of 211K+ Hyperliquid perpetual futures records integrated with Bitcoin Fear/Greed sentiment index for trading strategy recommendations.</p>
+      <div class="proj-metrics">
+        <span class="metric">📊 211K+ records</span>
+        <span class="metric">📉 Sentiment modeling</span>
+      </div>
+      <div class="proj-stack">
+        <span>Pandas</span><span>Statistics</span><span>Matplotlib</span>
+      </div>
+      <a href="https://github.com/vasanthkasula" target="_blank" class="proj-link">View Project ↗</a>
+    </article>
+
+    <article class="proj-card tilt-card reveal-up" data-color="#b44fff" style="--delay:0.2s">
+      <div class="proj-glow"></div>
+      <div class="proj-meta">
+        <span class="proj-tag">Gen AI</span>
+        <span class="proj-tag">LLM</span>
+      </div>
+      <div class="proj-num mono">06</div>
+      <h3 class="proj-title">RAG Chatbot Auto-Updating KB</h3>
+      <p class="proj-desc">LangChain chatbot with vector knowledge base that auto-refreshes via APScheduler. TF-IDF/LSA retrieval with Streamlit UI and real-time KB updates.</p>
+      <div class="proj-metrics">
+        <span class="metric">🔄 Auto-updating KB</span>
+        <span class="metric">⚙️ APScheduler</span>
+      </div>
+      <div class="proj-stack">
+        <span>LangChain</span><span>FAISS</span><span>TF-IDF</span><span>Streamlit</span>
+      </div>
+      <a href="https://github.com/vasanthkasula" target="_blank" class="proj-link">View Project ↗</a>
+    </article>
+
+  </div>
+</section>
+
+<!-- ═══════════════════ SKILLS ═══════════════════ -->
+<section id="skills">
+  <div class="section-noise"></div>
+  <div class="section-header reveal-up">
+    <div class="section-eyebrow">// 03 — Expertise</div>
+    <h2 class="section-title">The <em>Arsenal</em></h2>
+  </div>
+
+  <div class="skills-universe" id="skills-universe">
+    <!-- Skill orbs injected by JS -->
+  </div>
+
+  <div class="skills-grid reveal-up">
+    <div class="skill-domain tilt-card">
+      <div class="sd-icon">🧠</div>
+      <h4 class="sd-title">Machine Learning</h4>
+      <div class="sd-tags">
+        <span>Scikit-learn</span><span>XGBoost</span><span>Random Forest</span>
+        <span>SVM</span><span>Feature Eng.</span><span>EDA</span>
+      </div>
+    </div>
+    <div class="skill-domain tilt-card">
+      <div class="sd-icon">⚡</div>
+      <h4 class="sd-title">Deep Learning & NLP</h4>
+      <div class="sd-tags">
+        <span>TensorFlow</span><span>PyTorch</span><span>LLMs</span>
+        <span>NLP Pipelines</span><span>Computer Vision</span><span>OpenCV</span>
+      </div>
+    </div>
+    <div class="skill-domain tilt-card">
+      <div class="sd-icon">🤖</div>
+      <h4 class="sd-title">Gen AI & RAG</h4>
+      <div class="sd-tags">
+        <span>LangChain</span><span>CrewAI</span><span>RAG</span>
+        <span>HuggingFace</span><span>OpenAI API</span><span>Gemini</span>
+      </div>
+    </div>
+    <div class="skill-domain tilt-card">
+      <div class="sd-icon">🚀</div>
+      <h4 class="sd-title">Deploy & Cloud</h4>
+      <div class="sd-tags">
+        <span>Streamlit</span><span>Flask</span><span>Docker</span>
+        <span>AWS</span><span>Azure</span><span>MLOps</span>
+      </div>
+    </div>
+    <div class="skill-domain tilt-card">
+      <div class="sd-icon">🗄️</div>
+      <h4 class="sd-title">Data Engineering</h4>
+      <div class="sd-tags">
+        <span>Pandas</span><span>NumPy</span><span>SQL</span>
+        <span>PostgreSQL</span><span>MongoDB</span><span>Pipelines</span>
+      </div>
+    </div>
+    <div class="skill-domain tilt-card">
+      <div class="sd-icon">📊</div>
+      <h4 class="sd-title">Visualization</h4>
+      <div class="sd-tags">
+        <span>Power BI</span><span>Matplotlib</span><span>Seaborn</span>
+        <span>Plotly</span><span>Dashboards</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ EXPERIENCE ═══════════════════ -->
+<section id="experience">
+  <div class="section-noise"></div>
+  <div class="section-header reveal-up">
+    <div class="section-eyebrow">// 04 — Journey</div>
+    <h2 class="section-title">The <em>Path</em></h2>
+  </div>
+
+  <div class="timeline">
+    <div class="tl-spine"></div>
+
+    <div class="tl-item reveal-left">
+      <div class="tl-dot" style="--dot-color:#b44fff"></div>
+      <div class="tl-card tilt-card">
+        <div class="tl-header">
+          <div>
+            <div class="tl-role">Data Science Intern</div>
+            <div class="tl-company">Elavence Skills</div>
+          </div>
+          <span class="tl-date mono">Feb 2026 – Present</span>
+        </div>
+        <ul class="tl-points">
+          <li>Building production ML models for classification, regression, and NLP tasks</li>
+          <li>Deployed RAG chatbot with auto-updating vector KB using APScheduler + FAISS</li>
+          <li>Multi-personality LLM app via Mistral AI + LangChain on Streamlit Cloud</li>
+          <li>Local vision Q&A with SmolVLM-256M-Instruct on RTX 3050 (Gradio)</li>
+        </ul>
+        <div class="tl-tags"><span>Python</span><span>LangChain</span><span>TensorFlow</span><span>MLOps</span></div>
+      </div>
+    </div>
+
+    <div class="tl-item reveal-right">
+      <div class="tl-dot" style="--dot-color:#00d4ff"></div>
+      <div class="tl-card tilt-card">
+        <div class="tl-header">
+          <div>
+            <div class="tl-role">Data Analyst Intern</div>
+            <div class="tl-company">iGate Constructions</div>
+          </div>
+          <span class="tl-date mono">Jun 2024 – Jun 2025</span>
+        </div>
+        <ul class="tl-points">
+          <li>Statistical analysis & predictive models on construction project datasets</li>
+          <li>Interactive dashboards with Matplotlib/Seaborn and Power BI for stakeholders</li>
+          <li>Automated data cleaning pipelines, improving quality and workflow efficiency</li>
+        </ul>
+        <div class="tl-tags"><span>Python</span><span>Power BI</span><span>Statistics</span><span>EDA</span></div>
+      </div>
+    </div>
+
+    <div class="tl-item reveal-left">
+      <div class="tl-dot" style="--dot-color:#ff2d78"></div>
+      <div class="tl-card tilt-card">
+        <div class="tl-header">
+          <div>
+            <div class="tl-role">Freelance Web Developer</div>
+            <div class="tl-company">Sreeven Projects</div>
+          </div>
+          <span class="tl-date mono">Jun 2025 – Jul 2025</span>
+        </div>
+        <ul class="tl-points">
+          <li>Designed & deployed full-stack website (sreevenprojects.com)</li>
+          <li>Managed full lifecycle from client requirements to production</li>
+        </ul>
+        <div class="tl-tags"><span>Full-Stack</span><span>Deployment</span><span>Client Work</span></div>
+      </div>
+    </div>
+
+    <div class="tl-item reveal-right">
+      <div class="tl-dot" style="--dot-color:#ffd700"></div>
+      <div class="tl-card tilt-card">
+        <div class="tl-header">
+          <div>
+            <div class="tl-role">B.Tech CSE Graduate</div>
+            <div class="tl-company">BIET / JNTU Hyderabad</div>
+          </div>
+          <span class="tl-date mono">2020 – 2024</span>
+        </div>
+        <ul class="tl-points">
+          <li>CGPA: 6.5/10 · Specialization in ML, AI & Python development</li>
+          <li>🏆 Rank 1 — BIET Hackathon</li>
+          <li>Built Multiple Disease Prediction App & AI Manga Generator as capstone projects</li>
+        </ul>
+        <div class="tl-tags"><span>ML</span><span>AI</span><span>Python</span><span>Research</span></div>
+      </div>
+    </div>
+
+    <!-- Certs row -->
+    <div class="certs-row reveal-up">
+      <div class="cert-pill tilt-card">
+        <span class="cert-logo">🏅</span>
+        <div>
+          <div class="cert-name">IBM Data Science Pro</div>
+          <div class="cert-sub">Professional Certificate · 2025</div>
+        </div>
+      </div>
+      <div class="cert-pill tilt-card">
+        <span class="cert-logo">🪟</span>
+        <div>
+          <div class="cert-name">Microsoft Python Advanced</div>
+          <div class="cert-sub">Industry Certification</div>
+        </div>
+      </div>
+      <div class="cert-pill tilt-card">
+        <span class="cert-logo">🤖</span>
+        <div>
+          <div class="cert-name">Generative AI Certificate</div>
+          <div class="cert-sub">Elavence Skills · 2026</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ CONTACT ═══════════════════ -->
+<section id="contact">
+  <canvas id="contact-canvas"></canvas>
+  <div class="contact-inner">
+    <div class="section-eyebrow reveal-up">// 05 — Contact</div>
+    <h2 class="contact-title reveal-up">Let's Build<br/><em>Something Real</em></h2>
+    <p class="contact-sub reveal-up">Open to Data Scientist · ML Engineer · AI/GenAI Engineer roles.<br/>Hyderabad on-site or remote (India-based).</p>
+
+    <a href="mailto:kasulavasanth55@gmail.com" class="contact-email reveal-up">
+      kasulavasanth55@gmail.com
+      <span class="email-arrow">↗</span>
+    </a>
+
+    <div class="contact-socials reveal-up">
+      <a href="https://github.com/vasanthkasula" target="_blank" class="social-btn">GitHub</a>
+      <a href="https://linkedin.com/in/vasanth-kasula-314428285" target="_blank" class="social-btn">LinkedIn</a>
+      <a href="https://kaggle.com/vasanthkasula" target="_blank" class="social-btn">Kaggle</a>
+      <a href="https://leetcode.com/u/vasanth_kasula" target="_blank" class="social-btn">LeetCode</a>
+      <a href="https://vasanthkasula.github.io/vasanth-portfolio" target="_blank" class="social-btn">Portfolio</a>
+    </div>
+
+    <div class="contact-phone reveal-up mono">+91 79937 12715 · Hyderabad, India</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span class="mono">© 2025 Kasula Vasanth</span>
+  <span class="mono">Built with ♥ & Three.js</span>
+  <a href="#hero" class="footer-top mono">Back to top ↑</a>
+</footer>
+
+<!-- SCRIPTS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
